@@ -1,0 +1,35 @@
+// memory data file (do not edit the following line - required for mem load use)
+// instance=/tb/dut/mem
+// format=hex addressradix=h dataradix=h version=1.0 wordsperline=1 noaddress
+ab
+cd
+12
+18
+48
+52
+22
+ee
+ff
+ef
+ab
+cd
+12
+18
+48
+52
+22
+ee
+ff
+ef
+ab
+cd
+12
+18
+48
+52
+22
+ee
+ff
+ef
+52
+cd

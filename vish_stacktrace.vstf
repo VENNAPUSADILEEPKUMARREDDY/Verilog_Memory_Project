@@ -1,0 +1,16 @@
+# Current time Thu Aug 07 21:22:29 2025
+# ModelSim - Intel FPGA Edition Stack Trace
+# Program = vish
+# Id = "2020.1"
+# Version = "2020.02"
+# Date = "Feb 28 2020"
+# Platform = win32pe
+
+Exception c0000005 has occurred at address 71430eee. Traceback:
+# 0    0x71430eee: 'TkSetFocusWin + 0x29e'
+# 1    0x713e4bf0: 'Tk_SetGrid + 0x2190'
+# 2    0x713e8872: 'Tk_SetGrid + 0x5e12'
+# 3    0x715539f1: 'TclNREvalObjv + 0x3e1'
+StackWalk failed 299
+# End of Stack Trace
+
